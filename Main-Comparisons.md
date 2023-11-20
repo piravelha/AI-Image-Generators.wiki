@@ -15,3 +15,17 @@
 | DALL·E 3 (Bing Creator) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/48cf398d-923c-4699-bc6f-f3e9eba7abba) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/ecfaf222-f17d-4459-b3b0-2ef096df9ab3)
 
 
+# Neon Blossoms in the Sky
+
+* __Prompt:__ `"Rooftop garden in a futuristic cityscape, cherry blossom trees, neon-lit pagodas, floating holographic koi fish, twilight ambiance, cyberpunk aesthetic"`
+
+* __Negative Prompt:__ `"Industrial setting, daytime, traditional vehicles"`
+
+| Generator | Image 1 | Image 2 |
+|:---------:|:-------:|:-------:|
+| Stable Diffusion v1.5 | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/e8387013-4a25-468c-97cd-664257da973b) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/35d9867b-009b-400a-91b7-2896585743ca) |
+| Pixart-α | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/f78e1044-8a4e-4344-970d-ecd2837abe4e) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/789656db-c48c-4a22-8873-598c917ceab4) |
+| SD-XL | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/6d731f83-0b74-4f51-9a73-47217ad7dbb7) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/8b98ebac-75c6-4b18-a5e1-bbc372b7e122) |
+| Ideogram v0.2 | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/41f2ca65-7535-4525-9d3d-089ac59e77c5) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/b0347b7f-f693-4c60-8511-b5a1630d4046) |
+| Fooocus SDXL | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/4a5481f6-4cc9-4226-83d4-0da43675f37c) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/8c61d7ab-d213-4ce5-9ece-ea19f55719ca) |
+| DALL·E 3 | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/2e79f022-a0d9-4df1-9195-ca42c7a7166e) | ![image](https://github.com/piravelha/AI-Image-Generators/assets/140568241/b7f8c8f9-630d-4757-a44e-f4841fdcf210) |
